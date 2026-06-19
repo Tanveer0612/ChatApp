@@ -1,0 +1,55 @@
+# ===============================
+# Node dependencies (all services)
+# ===============================
+node_modules/
+backend/chat/node_modules/
+backend/mail/node_modules/
+backend/user/node_modules/
+frontend/node_modules/
+
+# ===============================
+# Environment files (secrets) -- NEVER commit these
+# ===============================
+.env
+.env.*
+!.env.example
+backend/chat/.env
+backend/mail/.env
+backend/user/.env
+frontend/.env*
+
+# ===============================
+# Next.js build output
+# ===============================
+frontend/.next/
+frontend/out/
+
+# ===============================
+# Backend build output (if any service compiles TS)
+# ===============================
+backend/*/dist/
+backend/*/build/
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===============================
+# OS / Editor junk
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===============================
+# Misc caches
+# ===============================
+.turbo/
+.cache/
+coverage/
